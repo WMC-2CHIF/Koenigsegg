@@ -2,6 +2,7 @@ header {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     font-size: 2.5rem;
     font-weight: 800;
+    color: white;
 }
 body {
     background-color: #F7F5F0;
@@ -12,22 +13,22 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 2rem 4rem;
-    background-color: #F7F5F0;
+    background-color: #111;
 }
 .head-links {
     margin-left: auto;
 }
 .head-links a {
     text-decoration: none;
-    color: #111;
+    color: white;
     font-weight: 600;
     margin: 1rem;
 }
 .marke-entdecken {
     text-decoration: none;
-    color: #111;
+    color: white;
     font-weight: 600;
-    background-color: #d5d5d5;
+    background-color: #CF202F;
     border: solid 1px #111;
     padding: 1rem;
 }
