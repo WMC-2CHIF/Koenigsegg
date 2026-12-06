@@ -1,9 +1,17 @@
+.btn-filled:hover,
+.btn-border:hover,
+.modelle-entdecken:hover,
+.Modelle-header a:hover,
+.Modelle a:hover,
+.Geschichte a:hover {
+  transform: scale(1.05) translateY(-2px);
+}
 /*Body1*/
 .KOENIGSEGG-ENTDECKEN {
   display: grid;
   padding: 4rem;
+  padding-bottom: 8rem;
   grid-template-columns: 1fr 1.2fr;
-  height: 100%;
   align-items: center;
   background-color: #111;
   .btn-filled {
@@ -15,6 +23,7 @@
     background-color: #cf202f;
     border: 1px #111 solid;
     padding: 0.85rem 1.75rem;
+    transition: transform 0.25s ease;
   }
   .btn-border {
     display: inline-block;
@@ -22,6 +31,7 @@
     color: white;
     border: solid white 1px;
     padding: 0.85rem 1.75rem;
+    transition: transform 0.25s ease;
   }
   h1 {
     color: white;
@@ -52,7 +62,7 @@
   grid-template-columns: 1.2fr 1fr;
   align-items: center;
   padding: 4rem;
-  background-color: #ebebeb;
+  background-color: #cfcccc;
   & h3 {
     font-weight: 600;
     font-size: 2rem;
@@ -60,6 +70,7 @@
   & h5 {
     font-size: 1rem;
     font-weight: 500;
+    max-width: 48ch;
   }
 }
 
@@ -71,11 +82,14 @@
   align-items: center;
   & div:nth-child(2) {
     margin-left: auto;
+    transition: transform 0.25s ease;
     & a {
+      display: inline-block;
       text-decoration: none;
       color: white;
       background-color: #111;
       padding: 0.85rem 1.75rem;
+      transition: transform 0.25s ease;
     }
   }
 }
@@ -90,6 +104,7 @@
     border: 1px solid black;
     display: flex;
     flex-direction: column;
+    margin-bottom: 4rem;
     img {
       width: 100%;
       height: 250px;
@@ -107,11 +122,12 @@
       background-color: #cf202f;
       margin: auto 1rem 1rem 1rem;
       align-self: center;
+      transition: transform 0.25s ease;
     }
   }
 }
 .red {
-  color: #ff6673;
+  color: #cf202f;
 }
 /*Body4*/
 .Technologie {
@@ -137,8 +153,8 @@
 .Geschichte {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 4rem;             /* Schafft sauberen Abstand zwischen Text und Bild */
-  align-items: center;   /* Zentriert Text und Bild vertikal zueinander */
+  gap: 4rem; /* Schafft sauberen Abstand zwischen Text und Bild */
+  align-items: center; /* Zentriert Text und Bild vertikal zueinander */
   padding: 4rem;
 
   /* Nur das erste Div (mit dem Text) bekommt das Padding */
@@ -157,7 +173,7 @@
     margin-top: 2rem;
     font-weight: 400;
     line-height: 1.6;
-    max-width: 64ch;  
+    max-width: 64ch;
   }
 
   a {
@@ -167,11 +183,63 @@
     background-color: #111;
     padding: 0.85rem 1.75rem;
     margin-top: 2rem;
+    transition: transform 0.25s ease;
   }
 
   img {
     object-fit: cover;
     width: 100%;
     display: block;
+  }
+}
+.Weiter-entdecken {
+  background-color: #eeeeee;
+  padding: 4rem;
+  text-align: center;
+  h2 {
+    font-weight: 700;
+    margin-bottom: 2rem;
+  }
+  p:nth-of-type(2) {
+    color: #555555;
+  }
+  a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #cf202f;
+    color: white;
+    padding: 1rem;
+  }
+}
+
+.Footer {
+  display: grid;
+  grid-template-columns: 4fr 1fr 1fr;
+  padding: 4rem;
+  background-color: #111;
+  div:nth-of-type(1) {
+    h2 {
+      color: white;
+      font-weight: 600;
+    }
+    p {
+      color: #b8bdc4;
+    }
+  }
+  div:nth-of-type(2) {
+    p:nth-of-type(1) {
+      color: white;
+    }
+    p:nth-of-type(n + 2) {
+      color: #b8bdc4;
+    }
+  }
+  div:nth-of-type(3) {
+    p:nth-of-type(1) {
+      color: white;
+    }
+    p:nth-of-type(n + 2) {
+      color: #b8bdc4;
+    }
   }
 }
